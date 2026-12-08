@@ -32,7 +32,7 @@ remove: check-TARGET
 	stow --verbose=1 --dotfiles -D ${TARGET} -t ${HOME}
 
 # Packages currently in use
-PACKAGES := clangd fcitx5 rime ruff tig wezterm zim
+PACKAGES := clangd fcitx5 ghostty rime ruff tig wezterm zim
 
 .PHONY: install-default
 install-default:
