@@ -61,6 +61,10 @@ config.command_palette_font_size = config_font_size
 
 config.window_background_opacity = 0.95
 
+-- Compact: no KDE title bar; window buttons live in a one-line tab bar
+config.window_decorations = "INTEGRATED_BUTTONS|RESIZE"
+config.use_fancy_tab_bar = false
+
 config.keys = {
   {
     key = "o",
